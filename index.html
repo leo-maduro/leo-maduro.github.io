@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Léo Maduro · Conseil, accompagnement et animation autour du cigare</title>
+<meta name="description" content="Léo Maduro conseille, accompagne et anime les professionnels autour du cigare : carte de cigares, formation des équipes, soirées dégustation.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17201C">
+<link rel="icon" href="assets/img/embleme-or.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('js-anim');</script>
+</head>
+<body>
+
+<a class="skip" href="#galerie">Aller au contenu</a>
+
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__brand" href="#accueil" aria-label="Léo Maduro, retour en haut">
+      <img src="assets/img/embleme-or.svg" alt="" width="26" height="29">
+      <img class="hdr__word" src="assets/img/mot-symbole-ivoire.svg" alt="Maduro" width="104" height="17">
+    </a>
+    <nav class="hdr__nav" aria-label="Sections">
+      <a href="#galerie">La soirée</a><a href="#soirees">Soirées</a><a href="#inclus">Inclus</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="hdr__act">
+      <a class="btn btn--sm" href="#contact">Organiser une soirée<i class="arw" aria-hidden="true"></i></a>
+      <button class="hdr__menu" type="button" aria-expanded="false" aria-controls="mnav">Menu</button>
+    </div>
+  </div>
+</header>
+
+<nav class="mnav" id="mnav" aria-label="Menu" hidden>
+  <a href="#galerie">La soirée</a><a href="#soirees">Soirées</a><a href="#inclus">Inclus</a><a href="#contact">Contact</a>
+</nav>
+
+<main>
+  <!-- Premier écran : la vidéo, lancée sans son dès le chargement -->
+  <section class="hero" id="accueil" aria-label="Accueil">
+    <video class="hero__vid" id="heroVid" autoplay muted loop playsinline preload="auto" poster="assets/video/accueil-affiche.jpg"
+           aria-label="Soirée cigares et spiritueux organisée par Léo Maduro">
+      <source src="assets/video/accueil-720p-leger.mp4" type="video/mp4">
+    </video>
+    <div class="hero__grain" aria-hidden="true"></div>
+    <div class="hero__shade" aria-hidden="true"></div>
+    <div class="wrap hero__txt">
+      <img class="hero__emb" src="assets/img/embleme-or.svg" alt="" aria-hidden="true" width="54" height="60">
+      <p class="lab hero__eb"><span class="rule"></span>Conseil · accompagnement · animation</p>
+      <h1 class="d1" data-lines><span class="ln"><span>Le cigare <em>au service</em></span></span> <span class="ln"><span>de votre établissement</span></span></h1>
+      <div class="orn" aria-hidden="true"><i></i><b>◆</b><i></i></div>
+      <p class="hero__p" data-fade>Léo Maduro conseille, accompagne et anime les hôtels, restaurants, plages et cavistes : carte de cigares, formation des équipes, soirées dégustation.</p>
+      <div class="hero__cta" data-fade>
+        <a class="btn" href="#contact">Organiser une soirée<i class="arw" aria-hidden="true"></i></a>
+        <a class="lnk" href="#soirees">Voir les soirées</a>
+      </div>
+    </div>
+    <div class="hero__ctl">
+      <button class="son" id="son" type="button" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path class="son__hp" d="M3 8h3l4-3v10l-4-3H3z"/><path class="son__off" d="M13 8l4 4m0-4l-4 4"/><path class="son__on" d="M13 7.5c1.2 1.4 1.2 3.6 0 5M15.5 5.5c2.3 2.6 2.3 6.4 0 9"/></svg><span>Activer le son</span></button>
+      <label class="vol" id="vol" hidden><span class="lab">Volume</span><input type="range" id="volR" min="0" max="100" step="1" value="70" aria-label="Volume de la vidéo"></label>
+      <button class="son son--play" id="play" type="button" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4l10 6-10 6z"/></svg><span>Lire la vidéo</span></button>
+    </div>
+    <a class="hero__cue lab" href="#galerie">Défiler<span aria-hidden="true"></span></a>
+  </section>
+
+
+
+
+  <!-- Galerie qui défile : la soirée en images -->
+  <section class="gal" id="galerie" aria-label="La soirée en images">
+    <div class="wrap gal__hd"><p class="lab"><span class="rule"></span>Cigar Art Beach Party · la soirée en images</p></div>
+    <div class="gal__piste" data-galerie>
+      <ul class="gal__rang">
+        <li><img src="assets/img/video/g01-service.jpg" alt="Une serveuse verse le champagne au bar de plage" loading="lazy"></li>
+        <li><img src="assets/img/video/g02-invites.jpg" alt="Deux invités souriants, verre à la main, sur les banquettes" loading="lazy"></li>
+        <li><img src="assets/img/video/g03-bar.jpg" alt="Carafe de spiritueux et agrumes sur le comptoir du bar" loading="lazy"></li>
+        <li><img src="assets/img/video/g04-cocktail.jpg" alt="Le barman verse un cocktail ambré" loading="lazy"></li>
+        <li><img src="assets/img/video/g05-allumage.jpg" alt="Un invité allume son cigare à côté d'un autre convive" loading="lazy"></li>
+        <li><img src="assets/img/video/g06-rhum.jpg" alt="Un rhum servi dans des verres à dégustation" loading="lazy"></li>
+        <li><img src="assets/img/video/g07-terrasse.jpg" alt="Les invités sur la terrasse au coucher du soleil" loading="lazy"></li>
+        <li><img src="assets/img/video/g08-groupe.jpg" alt="Un groupe d'invités pose pour une photo à la nuit tombée" loading="lazy"></li>
+        <li><img src="assets/img/video/g09-trinquer.jpg" alt="Les invités trinquent pendant le dîner" loading="lazy"></li>
+        <li><img src="assets/img/video/g10-fumee.jpg" alt="Deux invités fument leur cigare en fin de soirée" loading="lazy"></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Soirées : les photos -->
+  <section class="sec soir" id="soirees">
+    <div class="wrap">
+      <div class="sec__hd">
+        <div>
+          <p class="lab sec__eb"><span class="num">01</span><span class="rule"></span>Soirées</p>
+          <h2 class="d2" data-lines><span class="ln"><span>Une soirée cigares</span></span> <span class="ln"><span>de l'accueil au digestif</span></span></h2>
+        </div>
+        <p class="sec__p" data-fade>Allumage, accords, dîner : chaque moment est préparé avec vos équipes. Photos d'une soirée organisée par Léo Maduro.</p>
+      </div>
+      <div class="bento">
+        <figure class="bento__i bento__i--a"><img src="assets/img/photos/photo-0.jpg" alt="Un invité allume son cigare à la flamme douce" loading="lazy" width="1105" height="1600"><figcaption><span class="lab">Accueil</span>L'allumage</figcaption></figure>
+        <figure class="bento__i bento__i--b"><img src="assets/img/photos/photo-1.jpg" alt="Carafes de spiritueux ambrés servies en accord" loading="lazy" width="1600" height="1066"><figcaption><span class="lab">Accords</span>Les spiritueux</figcaption></figure>
+        <figure class="bento__i bento__i--c"><img src="assets/img/photos/photo-2.jpg" alt="Coffret de cigares ouvert, présenté aux invités" loading="lazy" width="1200" height="1600"><figcaption><span class="lab">Sélection</span>Le coffret</figcaption></figure>
+        <figure class="bento__i bento__i--d"><img src="assets/img/photos/photo-4.jpg" alt="Plateau de bouchées servi pendant la soirée" loading="lazy" width="1600" height="1066"><figcaption><span class="lab">Dîner</span>Les bouchées</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Ce qui est fourni -->
+  <section class="sec incl" id="inclus">
+    <div class="wrap incl__grid">
+      <figure class="incl__img" data-fade><img src="assets/img/video/mise-en-place.jpg" alt="Tables dressées avant l'arrivée des invités" loading="lazy"></figure>
+      <div>
+        <p class="lab sec__eb"><span class="num">02</span><span class="rule"></span>Inclus</p>
+        <h2 class="d2" data-lines><span class="ln"><span>Tout est prévu</span></span> <span class="ln"><span>pour vos invités</span></span></h2>
+        <ul class="incl__l">
+          <li data-fade>Une sélection de cigares adaptée à vos invités</li>
+          <li data-fade>Coupe-cigares, allumettes de cèdre et cendriers</li>
+          <li data-fade>La présentation des terroirs et des formats</li>
+          <li data-fade>Des accords spiritueux proposés avec votre carte</li>
+          <li data-fade>Un conseiller présent toute la soirée</li>
+          <li data-fade>Une fiche des cigares dégustés pour chaque invité</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- Contact : le brief -->
+  <section class="cta" id="contact">
+    <div class="cta__bg" aria-hidden="true"><img src="assets/img/photos/photo-3.jpg" alt="" loading="lazy"></div>
+    <div class="wrap cta__grid">
+      <div class="cta__intro">
+        <p class="lab sec__eb"><span class="num">03</span><span class="rule"></span>Contact</p>
+        <h2 class="d2" data-lines><span class="ln"><span>Parlons de</span></span> <span class="ln"><span>votre soirée</span></span></h2>
+        <p class="sec__p" data-fade>Quelques lignes suffisent. Nous revenons vers vous pour fixer un premier rendez-vous.</p>
+      </div>
+      <form class="brief" id="brief" novalidate data-email="aa@maduro.fr">
+        <fieldset class="chx" data-name="Projet">
+          <legend class="lab">Votre projet</legend>
+          <button type="button" aria-pressed="false">Soirée dégustation</button><button type="button" aria-pressed="false">Carte et cave</button><button type="button" aria-pressed="false">Formation</button><button type="button" aria-pressed="false">Événement privé</button>
+        </fieldset>
+        <fieldset class="chx" data-name="Invités">
+          <legend class="lab">Nombre d'invités</legend>
+          <button type="button" aria-pressed="false">Moins de 20</button><button type="button" aria-pressed="false">20 à 50</button><button type="button" aria-pressed="false">50 à 100</button><button type="button" aria-pressed="false">Plus de 100</button>
+        </fieldset>
+        <div class="fl2">
+          <label><span class="lab">Nom</span><input name="Nom" autocomplete="name" required></label>
+          <label><span class="lab">Établissement</span><input name="Établissement" autocomplete="organization"></label>
+        </div>
+        <div class="fl2">
+          <label><span class="lab">E-mail</span><input name="E-mail" type="email" autocomplete="email" required></label>
+          <label><span class="lab">Date souhaitée</span><input name="Date" placeholder="ex. juin 2027"></label>
+        </div>
+        <label><span class="lab">Votre projet en deux lignes</span><textarea name="Message" rows="3" required></textarea></label>
+        <p class="brief__rgpd">Votre messagerie s'ouvrira avec la demande déjà rédigée : il vous restera à l'envoyer. <a href="confidentialite.html">Vos données</a> servent uniquement à vous répondre.</p>
+        <div class="brief__end">
+          <button class="btn" type="submit">Envoyer la demande<i class="arw" aria-hidden="true"></i></button>
+          <p class="brief__st" id="briefSt" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="ft" id="pied">
+  <!-- bandeau photo de fin de soirée, appel centré -->
+  <div class="pa">
+    <div class="pa__bg" aria-hidden="true"><img src="assets/img/video/pied-nuit.jpg" alt="" loading="lazy"></div>
+    <div class="wrap pa__in">
+      <img class="pa__emb" src="assets/img/embleme-or.svg" alt="" width="46" height="51">
+      <p class="pa__t">Votre prochaine soirée cigares commence ici.</p>
+      <a class="btn" href="#contact">Organiser une soirée<i class="arw" aria-hidden="true"></i></a>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="ftm">
+      <div class="ftm__brand">
+        <img class="ftm__emb" src="assets/img/embleme-or.svg" alt="" width="34" height="38">
+        <p>Conseil, accompagnement et animation autour du cigare, auprès des hôtels, restaurants, plages et cavistes.</p>
+      </div>
+      <nav class="ftm__nav" aria-label="Pied de page"><a href="#accueil">Accueil</a><a href="#galerie">La soirée</a><a href="#soirees">Soirées</a><a href="#inclus">Inclus</a><a href="#contact">Contact</a></nav>
+      <div class="ftm__c">
+        <span class="lab">Écrire</span>
+        <a class="ftm__mail" href="mailto:aa@maduro.fr">aa@maduro.fr</a>
+      </div>
+    </div>
+    <div class="ft__bot lab"><span>© 2026 MADURO</span><a href="mentions-legales.html">Mentions légales</a><a href="conditions-utilisation.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité et cookies</a><span>L'abus d'alcool est dangereux pour la santé</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/vendor/gsap.min.js"></script>
+<script src="assets/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
