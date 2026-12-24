@@ -340,7 +340,7 @@ button { font: inherit; color: inherit; }
 .ftm__nav a { text-decoration: none; color: var(--tx-2); font-size: 15px; transition: color .25s; }
 .ftm__nav a:hover { color: var(--tx); }
 .ftm__c { display: grid; gap: 14px; align-content: start; }
-.ftm__mail { font-stretch: 104%; font-weight: 340; font-size: clamp(24px, 2.4vw, 34px); letter-spacing: -.035em; line-height: 1.1; text-decoration: none; overflow-wrap: anywhere; }
+.ftm__mail { font-weight: 400; font-size: 17px; letter-spacing: -.005em; line-height: 1.4; text-decoration: none; overflow-wrap: anywhere; }
 .ftm__mail:hover { text-decoration: underline; text-decoration-color: var(--or); text-underline-offset: 6px; text-decoration-thickness: 1px; }
 .ftm__p { color: var(--tx-2); font-size: 15px; }
 .ft__bot { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; padding: 22px 0 26px; border-top: 1px solid var(--line); color: var(--tx-3); }
